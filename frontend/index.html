@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>PC Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>PC Monitor</h1>
+
+    <div class="card">
+        <h2>CPU</h2>
+        <div class="bar"><div class="bar-fill" id="cpu-bar"></div></div>
+        <p id="cpu-text">0%</p>
+    </div>
+
+    <div class="card">
+        <h2>Memory</h2>
+        <div class="bar"><div class="bar-fill" id="mem-bar"></div></div>
+        <p id="mem-text">0 / 0</p>
+        <p id="swap-text">Swap: 0 / 0</p>
+    </div>
+
+    <div class="card">
+        <h2>Disk</h2>
+        <div class="bar"><div class="bar-fill" id="disk-bar"></div></div>
+        <p id="disk-text">0%</p>
+    </div>
+
+    <div class="card">
+        <h2>Processes (top 30 by CPU)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th class="num">PID</th>
+                    <th>USER</th>
+                    <th>NAME</th>
+                    <th class="num">CPU%</th>
+                    <th class="num">MEM%</th>
+                    <th class="num">RSS</th>
+                </tr>
+            </thead>
+            <tbody id="proc-tbody"></tbody>
+        </table>
+    </div>
+
+    <script src="dist/app.js"></script>
+</body>
+</html>
